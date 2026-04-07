@@ -1,0 +1,38 @@
+body {
+  background-color: #161615;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  color: #ffffff;
+}
+
+h1 {
+  color: #b8924a;
+}
+h2 {
+  color: #fffac4;
+}
+
+a {
+  color: #b8924a;
+}
+a:visited {
+  color: #deff22;
+}
+a:hover {
+  color: #ffffff;
+}
+
+header {
+  background-color: #0d1b2a;
+  display: flex;
+}
+
+ul {
+  padding-left: 20px;
+  list-style: none;
+}
+
+li {
+  list-style: none;
+}
+
